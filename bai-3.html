@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức</title>
+  <meta name="description" content="Nghiên cứu và ứng dụng Prompt Engineering trong học tập chủ đề Âm nhạc qua 3 tác vụ và 3 cấp độ prompt.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức">
+  <meta property="og:description" content="Nghiên cứu và ứng dụng Prompt Engineering trong học tập chủ đề Âm nhạc qua 3 tác vụ và 3 cấp độ prompt.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html" aria-current="page"><span>03</span><span>Viết prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html" aria-current="page"><span>03</span>Viết prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--plain">
+  <span class="head-index" aria-hidden="true">03</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 3 — Tổng quan về trí tuệ nhân tạo</span>
+      <span class="pts-badge"><b>0,75</b> điểm</span>
+    </div>
+    <h1 data-head>Viết Prompt hiệu quả cho các tác vụ học tập</h1>
+    <p class="sub" data-head>Nghiên cứu và ứng dụng Prompt Engineering trong học tập — Chủ đề: Âm nhạc.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu &amp; Lựa chọn tác vụ</h2></div>
+      <div class="body">
+<div class="tools"><span class="tool tool--ai"><b>Gemini- Neon 4.0</b> · công cụ thử nghiệm</span><span class="tool">Ngày thực hiện: 28/10</span><span class="tool">Chủ đề: Âm nhạc</span></div>
+<p>Phát triển kỹ năng thiết kế và tối ưu câu lệnh (Prompt Engineering) nhằm khai thác hiệu quả khả năng của các mô hình ngôn ngữ lớn (LLM) trong quá trình học tập, nghiên cứu tài liệu và tự kiểm tra kiến thức thuộc lĩnh vực âm nhạc.</p>
+<h3>3 tác vụ học tập phổ biến được lựa chọn</h3>
+<ol class="steps">
+  <li><strong>Tác vụ 1 — Tóm tắt một bài đọc / tài liệu học thuật:</strong> Chủ đề <em>Tác động của việc học nhạc cụ đối với chức năng nhận thức và trí nhớ</em>.</li>
+  <li><strong>Tác vụ 2 — Giải thích một khái niệm phức tạp:</strong> Chủ đề <em>Bình quân luật 12 âm (12-Tone Equal Temperament) và khoảng lệch Pythagoras</em>.</li>
+  <li><strong>Tác vụ 3 — Tạo bộ câu hỏi ôn tập cho một chủ đề:</strong> Chủ đề <em>Nhạc lý cơ bản và cấu trúc âm nhạc dành cho sinh viên năm nhất</em>.</li>
+</ol>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Thử nghiệm &amp; So sánh các phiên bản Prompt</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Văn bản nguồn sử dụng cho Tác vụ 1</h3>
+  <blockquote>
+    “Trong hai thập kỷ qua, nhiều công trình khoa học thần kinh và tâm lý học âm nhạc đã khảo sát mối liên hệ giữa việc rèn luyện nhạc cụ dài hạn và khả năng nhận thức của con người. Quá trình đọc bản nhạc, điều khiển vận động hai tay độc lập đồng thời lắng nghe để điều chỉnh cao độ và nhịp phách buộc não bộ phải huy động liên tục nhiều vùng chức năng cùng lúc, bao gồm vỏ não thính giác, vỏ não vận động và vùng tiền trán. Sự phối hợp cường độ cao này được cho là thúc đẩy tính mềm dẻo của thần kinh (neuroplasticity), từ đó hỗ trợ cải thiện trí nhớ làm việc, khả năng tập trung chú ý và kỹ năng xử lý ngôn ngữ — đặc biệt là khả năng phân biệt thanh điệu và âm vị. Một số nghiên cứu thực nghiệm cũng ghi nhận nhóm trẻ học nhạc bài bản có xu hướng đạt kết quả nhỉnh hơn ở các bài kiểm tra chức năng điều hành so với nhóm đối chứng không học nhạc. Tuy nhiên, các nhà nghiên cứu nhấn mạnh rằng không thể vội vàng kết luận học nhạc trực tiếp gây ra trí thông minh vượt trội. Phần lớn dữ liệu hiện có vẫn mang tính tương quan nhiều hơn là quan hệ nhân quả, bởi những gia đình đầu tư cho con học nhạc thường đồng thời có điều kiện kinh tế – xã hội thuận lợi và môi trường học tập tích cực hơn. Do đó, các công trình trong tương lai cần thiết kế thí nghiệm ngẫu nhiên dài hạn để tách biệt rõ tác động thực sự của giáo dục âm nhạc.”
+  </blockquote>
+
+  <h3>1. Tác vụ 1: Tóm tắt bài đọc / tài liệu học thuật</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Phiên bản Prompt</th>
+        <th>Nội dung Prompt</th>
+        <th>Kết quả đầu ra (Tóm tắt)</th>
+        <th>Đánh giá ưu / nhược điểm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Prompt cơ bản</strong></td>
+        <td>[Dán văn bản nguồn ở trên] Hãy tóm tắt đoạn văn này cho tôi.</td>
+        <td>Đoạn văn nói rằng việc học nhạc cụ lâu dài giúp não bộ hoạt động tốt hơn, cải thiện trí nhớ và ngôn ngữ nhờ phối hợp nhiều giác quan. Tuy nhiên, chưa thể khẳng định học nhạc làm người học thông minh hơn vì còn phụ thuộc điều kiện gia đình.</td>
+        <td><strong>Ưu:</strong> Nhanh gọn, nắm được ý bao quát ban đầu.<br><strong>Nhược:</strong> Thiếu cấu trúc phân lớp, lược mất thuật ngữ cốt lõi (neuroplasticity, tương quan vs. nhân quả) và định hướng nghiên cứu tương lai.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt cải tiến</strong></td>
+        <td>Hãy tóm tắt đoạn tài liệu dưới đây trong khoảng 90–120 từ, trình bày dưới dạng các gạch đầu dòng rõ ràng, mạch lạc. Nội dung cần làm nổi bật: (1) luận điểm chính, (2) cơ chế tác động lên não bộ và (3) hạn chế của nghiên cứu hiện tại. Văn bản cần tóm tắt: <code>"""[Dán văn bản nguồn ở trên]"""</code></td>
+        <td>– Luận điểm chính: Nhiều nghiên cứu ghi nhận mối liên hệ giữa học nhạc cụ dài hạn và khả năng nhận thức tốt hơn.<br>– Cơ chế: Đọc nhạc, vận động hai tay và lắng nghe đồng thời huy động nhiều vùng não, thúc đẩy tính mềm dẻo thần kinh, hỗ trợ trí nhớ làm việc, chú ý và xử lý ngôn ngữ.<br>– Hạn chế: Dữ liệu chủ yếu mang tính tương quan (chịu ảnh hưởng yếu tố kinh tế – xã hội), chưa chứng minh quan hệ nhân quả.</td>
+        <td><strong>Ưu:</strong> Kiểm soát độ dài hợp lý, bố cục mạch lạc, tách biệt lệnh và văn bản bằng dấu phân cách.<br><strong>Nhược:</strong> Chưa khai thác sâu hướng mở rộng thí nghiệm và chưa kiểm soát mức độ bám sát học thuật.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt nâng cao</strong><br><small>(Role + Chain-of-Thought)</small></td>
+        <td>Vai trò: Chuyên gia tổng hợp tài liệu tâm lý học âm nhạc, cô đọng chính xác thông tin khoa học, không suy diễn ngoài văn bản. Nhiệm vụ: Tóm tắt tài liệu trong dấu <code>"""</code> ở cuối prompt. Quy trình tư duy: Phân tích lần lượt 3 bước: (1) Vấn đề nghiên cứu trung tâm; (2) Cơ chế thần kinh &amp; bằng chứng thực nghiệm; (3) Giới hạn phương pháp &amp; hướng khắc phục. Định dạng đầu ra (chỉ in kết quả cuối): Tổng quan (1 câu); Phát hiện chính (3 gạch đầu dòng); Hạn chế &amp; hướng mở rộng (2 dòng).</td>
+        <td>– Tổng quan: Tổng hợp mối liên hệ tích cực nhưng chưa thể quy kết nhân quả giữa việc rèn luyện nhạc cụ lâu dài và chức năng nhận thức.<br>– Phát hiện chính: (1) Huy động đồng thời vỏ não thính giác, vận động và tiền trán; (2) Thúc đẩy tính mềm dẻo thần kinh, cải thiện trí nhớ làm việc, chú ý và phân biệt thanh điệu/âm vị; (3) Trẻ học nhạc bài bản nhỉnh hơn về chức năng điều hành.<br>– Hạn chế &amp; mở rộng: Dữ liệu nặng tính tương quan do nhiễu kinh tế – xã hội; cần thí nghiệm ngẫu nhiên dài hạn.</td>
+        <td><strong>Ưu:</strong> Chuẩn mực học thuật cao, giữ trọn thuật ngữ chuyên ngành, phân lớp logic rõ ràng và hạn chế suy diễn sai nguồn.<br><strong>Nhược:</strong> Câu lệnh dài, tốn công chuẩn bị nếu chỉ cần đọc lướt nhanh.</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h3>2. Tác vụ 2: Giải thích một khái niệm phức tạp</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Phiên bản Prompt</th>
+        <th>Nội dung Prompt</th>
+        <th>Kết quả đầu ra (Tóm tắt)</th>
+        <th>Đánh giá ưu / nhược điểm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Prompt cơ bản</strong></td>
+        <td>Bình quân luật 12 âm là gì?</td>
+        <td>Bình quân luật 12 âm (12-Tone Equal Temperament) là hệ thống lên dây chia một quãng tám thành 12 nửa cung bằng nhau theo tỷ lệ tần số căn bậc 12 của 2, giúp nhạc cụ phím như piano chơi được ở mọi giọng.</td>
+        <td><strong>Ưu:</strong> Ngắn gọn, đi thẳng vào định nghĩa cốt lõi.<br><strong>Nhược:</strong> Quá hàn lâm và sơ sài; người mới không hiểu nguyên nhân ra đời hay mâu thuẫn âm học phía sau.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt cải tiến</strong></td>
+        <td>Hãy giải thích khái niệm "Bình quân luật 12 âm (12-Tone Equal Temperament)" một cách khoa học và dễ hiểu cho người mới học nhạc. Nội dung cần có: (1) định nghĩa, (2) vấn đề toán học/âm thanh mà hệ thống này giải quyết (nhắc tới khoảng lệch Pythagoras), (3) ưu và nhược điểm so với cách lên dây tự nhiên theo quãng 5 đúng (tỷ lệ 3:2).</td>
+        <td>– Định nghĩa: Chia đều quãng tám thành 12 nửa cung bằng nhau (mỗi nửa cung 100 cent).<br>– Vấn đề âm học: Chồng 12 quãng 5 đúng (3:2)¹² không khớp khít với 7 quãng tám (2⁷), dư ra khoảng 23,46 cent (khoảng lệch Pythagoras).<br>– Ưu / nhược: Chuyển giọng tự do trên piano, nhưng các quãng 5 và quãng 3 đều lệch nhẹ so với cộng hưởng tự nhiên.</td>
+        <td><strong>Ưu:</strong> Đầy đủ khía cạnh khoa học, cấu trúc rõ, có so sánh ưu/nhược điểm.<br><strong>Nhược:</strong> Giọng văn còn giống sách giáo khoa, hơi khô khan với người không quen công thức toán – lý.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt nâng cao</strong><br><small>(Role + Chain-of-Thought + Ẩn dụ)</small></td>
+        <td>Vai trò: Giảng viên nhạc lý giảng giải trực quan, dí dỏm, biến nghịch lý âm học khô khan thành câu chuyện gần gũi cho sinh viên năm nhất. Nhiệm vụ: Giải thích "Bình quân luật 12 âm". Lộ trình (4 nút thắt): (1) Mở đầu gợi tò mò vì sao piano chuẩn lại hơi "lệch dây"; (2) Mâu thuẫn 12 quãng 5 và 7 quãng tám (khoảng lệch Pythagoras); (3) Ẩn dụ lát 12 viên gạch quanh vòng tròn bị dư; (4) Chốt ý nghĩa "sự thỏa hiệp thiên tài". Phong cách: Sinh động; giải nghĩa ngắn mọi thuật ngữ/con số (cent, tỷ lệ 3:2).</td>
+        <td>– Mở đầu: Nghịch lý cây piano hòa tấu "nghe chuẩn" nhưng hầu hết quãng đều lệch nhẹ.<br>– Khoảng lệch Pythagoras: 12 bước nhảy quãng 5 không khớp 7 quãng tám, lệch khoảng 23,46 cent (gần 1/4 nửa cung).<br>– Ẩn dụ: Lát 12 viên gạch quanh vòng tròn bị dôi một mảnh nhỏ — thay vì dồn lỗi vào viên cuối, ta mài nhẹ từng viên cho tròn đều.<br>– Ý nghĩa: Mở đường cho việc tự do chuyển giọng qua cả 12 cung bậc trong âm nhạc hiện đại.</td>
+        <td><strong>Ưu:</strong> Sinh động, trực quan, dễ ghi nhớ bản chất ngay cả với người mới; bám sát vai trò giảng viên.<br><strong>Nhược:</strong> Nội dung dài hơn mức tra cứu nhanh; cần tự kiểm tra lại độ chính xác của các số liệu âm học.</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h3>3. Tác vụ 3: Tạo bộ câu hỏi ôn tập cho một chủ đề</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Phiên bản Prompt</th>
+        <th>Nội dung Prompt</th>
+        <th>Kết quả đầu ra (Tóm tắt)</th>
+        <th>Đánh giá ưu / nhược điểm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Prompt cơ bản</strong></td>
+        <td>Tạo bộ câu hỏi ôn tập cho chủ đề nhạc lý cơ bản.</td>
+        <td>Cung cấp 5 câu hỏi đơn giản về khuông nhạc, 7 bậc âm, khóa Sol, nhịp 4/4 và trường độ nốt trắng kèm đáp án ngắn gọn.</td>
+        <td><strong>Ưu:</strong> Tạo nhanh câu hỏi kiểm tra trí nhớ bề nổi.<br><strong>Nhược:</strong> Số lượng ít, kiến thức dàn trải, không phân loại mức độ nhận thức hay phương án nhiễu.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt cải tiến</strong></td>
+        <td>Hãy tạo bộ 10 câu hỏi ôn tập về chủ đề Nhạc lý cơ bản cho sinh viên năm nhất. Yêu cầu: 5 câu trắc nghiệm (A–D), 3 câu trả lời ngắn, 2 câu tự luận; mức độ tăng dần từ dễ đến khó; cuối bài có đáp án và giải thích ngắn gọn; đánh số 1–10 rõ ràng.</td>
+        <td>Bộ 10 câu đúng tỷ lệ định dạng: trắc nghiệm về khóa Sol/trường độ/quãng/hóa biểu/nhịp 6/8; trả lời ngắn về âm giai trưởng – thứ, giọng song song, quãng; tự luận phân tích vòng hợp âm I–IV–V–I và cấu trúc AABA vs. Verse–Chorus–Bridge, kèm đáp án cuối bài.</td>
+        <td><strong>Ưu:</strong> Đúng số lượng, đa dạng dạng câu hỏi, phù hợp trình độ sinh viên.<br><strong>Nhược:</strong> Chưa chuẩn hóa theo thang Bloom; các phương án nhiễu đôi khi còn dễ đoán.</td>
+      </tr>
+      <tr>
+        <td><strong>Prompt nâng cao</strong><br><small>(Role + Few-Shot + Chain-of-Thought)</small></td>
+        <td>Vai trò: Giảng viên nhạc lý xây dựng ngân hàng câu hỏi trắc nghiệm theo thang Bloom. Nhiệm vụ: Thiết kế 10 câu trắc nghiệm (A–D) Nhạc lý cơ bản cho sinh viên năm nhất. Ví dụ mẫu (Few-shot): Câu hỏi hợp âm Đô trưởng (C–E–G) kèm giải thích lý do từng đáp án B, C, D sai. Quy trình: Bao phủ 5 trọng tâm (mỗi trọng tâm 2 câu), phân bổ 2 Nhớ – 3 Hiểu – 3 Vận dụng – 2 Phân tích; tự rà soát tính duy nhất của đáp án đúng; trình bày đề trước rồi lập bảng đáp án giải thích loại trừ.</td>
+        <td>Bộ 10 câu đồng đều trên 5 mảng trọng tâm (Cao độ &amp; Quãng, Tiết tấu &amp; Nhịp, Âm giai &amp; Giọng, Hợp âm, Cấu trúc bài hát), gắn nhãn rõ 4 mức Bloom. Các đáp án nhiễu phản ánh lỗi nhầm phổ biến (quãng 2 tăng vs. 3 thứ, nhịp đơn vs. kép, hợp âm át phụ E7), kèm bảng giải thích loại trừ chi tiết ở cuối.</td>
+        <td><strong>Ưu:</strong> Chất lượng sư phạm rất cao, câu hỏi không mập mờ, đúng mẫu nhờ kỹ thuật few-shot.<br><strong>Nhược:</strong> Nhiều ràng buộc đồng thời nên người dùng vẫn cần rà lại ký hiệu nốt/hợp âm sau khi AI tạo đề.</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h3>4. Bảng chấm điểm so sánh nhanh (Thang điểm 1–5)</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Tiêu chí đánh giá</th>
+        <th>Prompt cơ bản</th>
+        <th>Prompt cải tiến</th>
+        <th>Prompt nâng cao</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Độ chính xác và bám sát trọng tâm</td><td>3 / 5</td><td>4 / 5</td><td><strong>5 / 5</strong></td></tr>
+      <tr><td>Cấu trúc và định dạng đầu ra</td><td>2 / 5</td><td>4 / 5</td><td><strong>5 / 5</strong></td></tr>
+      <tr><td>Mức độ phù hợp với đối tượng học</td><td>2 / 5</td><td>4 / 5</td><td><strong>5 / 5</strong></td></tr>
+      <tr><td>Tính sư phạm / chiều sâu giải thích</td><td>2 / 5</td><td>3,5 / 5</td><td><strong>5 / 5</strong></td></tr>
+    </tbody>
+  </table></div>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Phân tích, Nguyên tắc &amp; Minh chứng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Phân tích lý do một số Prompt hiệu quả hơn</h3>
+  <p>Kết quả đối chiếu trên cả 3 tác vụ âm nhạc cho thấy chất lượng đầu ra của mô hình ngôn ngữ lớn phụ thuộc trực tiếp vào cách tổ chức thông tin trong câu lệnh, với 4 nguyên nhân cốt lõi:</p>
+  <div class="diff">
+    <div class="diff-item">
+      <div class="q">1. Mức độ cụ thể và ràng buộc định dạng đầu ra</div>
+      <div class="a">Prompt cơ bản chỉ đặt câu hỏi mở nên AI trả lời an toàn ở bề nổi, bỏ sót ý học thuật quan trọng (tương quan vs. nhân quả ở Tác vụ 1; khoảng lệch Pythagoras ở Tác vụ 2). Prompt cải tiến và nâng cao đặt ranh giới rõ ràng (90–120 từ, 3 gạch đầu dòng, đúng 10 câu chia đều 5 chủ đề) giúp đầu ra mạch lạc và giảm công sức biên tập lại.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">2. Hiệu quả từ kỹ thuật định hình vai trò (Role Prompting)</div>
+      <div class="a">Gán vai trò cụ thể (chuyên gia tổng hợp tài liệu tâm lý học âm nhạc, giảng viên nhạc lý giảng giải trực quan) giúp AI điều chỉnh đúng vốn từ chuyên môn và giọng điệu. Ở Tác vụ 2, vai trò giảng viên kết hợp ẩn dụ đã biến phép tính tỷ lệ tần số khô khan thành hình ảnh lát 12 viên gạch quanh vòng tròn rất dễ nắm bắt.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">3. Sức mạnh của Chain-of-Thought và ví dụ mẫu (Few-Shot)</div>
+      <div class="a"><strong>Chain-of-Thought</strong> chia bài toán thành chuỗi bước tuần tự (vấn đề → cơ chế &amp; bằng chứng → giới hạn; tự rà soát đáp án nhiễu) giúp giảm sót ý và tránh lỗi đề trắc nghiệm mơ hồ. <strong>Few-Shot Examples</strong> đưa sẵn 1 câu hỏi mẫu về hợp âm Đô trưởng kèm lời giải loại trừ để AI sao chép đúng chuẩn sư phạm mà không cần mô tả dài dòng.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">4. Sự đánh đổi (Trade-off) khi thiết kế prompt</div>
+      <div class="a">Prompt càng chi tiết không phải lúc nào cũng tối ưu: khi tra nhanh kiến thức đơn lẻ (như “quãng 3 trưởng gồm bao nhiêu cung?”), prompt cơ bản tiết kiệm thời gian hơn. Prompt nâng cao đòi hỏi kiểm tra tính nhất quán giữa các ràng buộc (khớp chủ đề và mức Bloom) và luôn tự rà lại tính chính xác chuyên môn.</div>
+    </div>
+  </div>
+
+  <h3>Tổng hợp 7 nguyên tắc và mẹo viết Prompt hiệu quả</h3>
+  <ul class="bullets">
+    <li><strong>Xác định rõ mục tiêu và đối tượng người học:</strong> Luôn nêu trình độ tiếp nhận (người mới, sinh viên năm nhất hay nghiên cứu chuyên sâu) để AI điều chỉnh độ khó phù hợp.</li>
+    <li><strong>Ràng buộc nhất quán về định dạng và độ dài:</strong> Quy định cụ thể số từ, số câu, kiểu trình bày (gạch đầu dòng, bảng đáp án) và tránh các yêu cầu mâu thuẫn nhau.</li>
+    <li><strong>Tách biệt hướng dẫn và dữ liệu đầu vào:</strong> Dùng dấu phân cách rõ ràng như <code>"""</code> hoặc <code>###</code> quanh văn bản nguồn để mô hình không nhầm tài liệu với câu lệnh.</li>
+    <li><strong>Áp dụng Role Prompting đúng ngữ cảnh:</strong> Giao đúng vai trò gắn liền với phong cách đầu ra mong muốn (chuyên gia tổng hợp khoa học, giảng viên truyền cảm hứng, người biên soạn đề thi).</li>
+    <li><strong>Chia nhỏ tác vụ phức tạp (Chain-of-Thought):</strong> Dẫn dắt AI đi qua từng bước tư duy hoặc thêm bước tự kiểm tra trước khi xuất kết quả cuối cùng.</li>
+    <li><strong>Bổ sung ví dụ mẫu (Few-Shot Prompting):</strong> Cung cấp 1–2 ví dụ mẫu chuẩn khi cần định dạng đặc thù hoặc chất lượng giải thích cao.</li>
+    <li><strong>Thử nghiệm lặp lại và tự kiểm chứng kiến thức:</strong> Không dùng ngay kết quả đầu tiên mà chưa đối chiếu; luôn kiểm tra lại con số âm học, tên nốt, quãng và hợp âm trước khi đưa vào tài liệu ôn tập chính thức.</li>
+  </ul>
+
+  <h3>Ảnh chụp màn hình các bước thực hiện</h3>
+  <div class="product-row">
+    <figure class="shot">
+      <img src="assets/img/bai-3/image002.jpg" alt="Ảnh 1: Hình 1 – Tác vụ 1 (Prompt cơ bản)" loading="lazy">
+      <figcaption><strong>Ảnh 1:</strong> Hình 1 – Tác vụ 1 (Prompt cơ bản)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image004.jpg" alt="Ảnh 2: Hình 2 &amp; mở đầu Hình 3 – Tác vụ 1 (Prompt cải tiến &amp; nâng cao)" loading="lazy">
+      <figcaption><strong>Ảnh 2:</strong> Hình 2 &amp; mở đầu Hình 3 – Tác vụ 1 (Prompt cải tiến &amp; nâng cao)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image006.jpg" alt="Ảnh 3: Hình 3 (Kết quả) &amp; Hình 4 – Tác vụ 1 &amp; Tác vụ 2 (Prompt cơ bản)" loading="lazy">
+      <figcaption><strong>Ảnh 3:</strong> Hình 3 (Kết quả) &amp; Hình 4 – Tác vụ 1 &amp; Tác vụ 2 (Prompt cơ bản)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image008.jpg" alt="Ảnh 4: Hình 5 &amp; mở đầu Hình 6 – Tác vụ 2 (Prompt cải tiến &amp; nâng cao)" loading="lazy">
+      <figcaption><strong>Ảnh 4:</strong> Hình 5 &amp; mở đầu Hình 6 – Tác vụ 2 (Prompt cải tiến &amp; nâng cao)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image010.jpg" alt="Ảnh 5: Hình 6 (Kết quả) – Tác vụ 2 (Prompt nâng cao)" loading="lazy">
+      <figcaption><strong>Ảnh 5:</strong> Hình 6 (Kết quả) – Tác vụ 2 (Prompt nâng cao)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image012.jpg" alt="Ảnh 6: Hình 7 &amp; Hình 8 (Phần 1) – Tác vụ 3 (Prompt cơ bản &amp; cải tiến)" loading="lazy">
+      <figcaption><strong>Ảnh 6:</strong> Hình 7 &amp; Hình 8 (Phần 1) – Tác vụ 3 (Prompt cơ bản &amp; cải tiến)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image014.jpg" alt="Ảnh 7: Hình 8 (Phần 2) – Tác vụ 3 (Tự luận &amp; Đáp án)" loading="lazy">
+      <figcaption><strong>Ảnh 7:</strong> Hình 8 (Phần 2) – Tác vụ 3 (Tự luận &amp; Đáp án)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image016.jpg" alt="Ảnh 8: Hình 9 (Phần 1) – Tác vụ 3 (Prompt nâng cao &amp; 10 câu Bloom)" loading="lazy">
+      <figcaption><strong>Ảnh 8:</strong> Hình 9 (Phần 1) – Tác vụ 3 (Prompt nâng cao &amp; 10 câu Bloom)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-3/image018.jpg" alt="Ảnh 9: Hình 9 (Phần 2) – Tác vụ 3 (Bảng đáp án &amp; giải thích loại trừ)" loading="lazy">
+      <figcaption><strong>Ảnh 9:</strong> Hình 9 (Phần 2) – Tác vụ 3 (Bảng đáp án &amp; giải thích loại trừ)</figcaption>
+    </figure>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a href="bai-2.html"><span class="nav-kicker">← Bài trước</span><span class="nav-title">02 · Tìm kiếm và đánh giá thông tin</span></a>
+      <a href="bai-4.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">04 · Công cụ hợp tác trực tuyến</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

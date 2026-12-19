@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 05 — Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung | Trịnh Bá Đức</title>
+  <meta name="description" content="Báo cáo quá trình sản xuất video thực nghiệm Nhóm 1 (INF2501_12): Ứng dụng công nghệ số trong học tập, luyện tập và ký âm âm nhạc với SazMate và Sight Singing.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 05 — Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung | Trịnh Bá Đức">
+  <meta property="og:description" content="Báo cáo quá trình sản xuất video thực nghiệm Nhóm 1 (INF2501_12): Ứng dụng công nghệ số trong học tập, luyện tập và ký âm âm nhạc với SazMate và Sight Singing.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html" aria-current="page"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html" aria-current="page"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--photo">
+  <div class="head-bg"><img src="assets/img/poster.webp" alt=""></div>
+  <span class="head-index" aria-hidden="true">05</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 5 — Sáng tạo nội dung số</span>
+      <span class="pts-badge"><b>1,0</b> điểm</span>
+    </div>
+    <h1 data-head>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h1>
+    <p class="sub" data-head>Báo cáo quá trình sản xuất video thực nghiệm — Đề tài: Ứng dụng công nghệ số trong học tập, luyện tập và ký âm âm nhạc.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Video sản phẩm, Phân công &amp; Mục tiêu</h2></div>
+      <div class="body">
+<div class="tools">
+  <span class="tool"><b>SazMate Music Notation</b> · ký âm trực tuyến</span>
+  <span class="tool"><b>Sight Singing</b> · luyện xướng âm</span>
+  <span class="tool"><b>CapCut</b> · dựng video thực nghiệm</span>
+  <span class="tool"><b>Google Docs</b> · biên soạn báo cáo</span>
+</div>
+<div class="report-actions">
+  <a class="btn" href="https://docs.google.com/document/d/1oQphOdbQYiFl-JMLTWrQcxju8c-Q1b8s/edit" target="_blank" rel="noopener">Mở bản gốc trên Google Docs</a>
+  <a class="btn" href="https://youtu.be/TTUfCk0xYgQ" target="_blank" rel="noopener">Mở video trên YouTube</a>
+</div>
+
+<div class="product">
+  <h3>Video sản phẩm thực nghiệm</h3>
+  <figure class="product-shot">
+    <div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#000;">
+      <iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;" src="https://www.youtube.com/embed/TTUfCk0xYgQ?si=Amj1AMx70fCXB-bI" title="Video thực nghiệm SazMate và Sight Singing — Nhóm 1 INF2501_12" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <figcaption><strong>Video thực nghiệm (7 phút):</strong> Ứng dụng công nghệ số trong học tập, luyện tập và ký âm âm nhạc — Nhóm 1 (INF2501_12).</figcaption>
+  </figure>
+
+  <h3>Báo cáo quá trình sản xuất video thực nghiệm</h3>
+  <p><strong>Đề tài:</strong> Ứng dụng công nghệ số trong học tập, luyện tập và ký âm âm nhạc.</p>
+  <ul class="bullets">
+    <li><strong>Đơn vị:</strong> Bộ Giáo dục và Đào tạo — Trường Đại học Sư phạm Nghệ thuật Trung ương.</li>
+    <li><strong>Học phần:</strong> INF2501_12 · <strong>Giảng viên hướng dẫn:</strong> Vũ Việt Hoàng.</li>
+    <li><strong>Nhóm thực hiện:</strong> Nhóm 1 (Trần Phương Linh, Phạm Tuấn Anh, Nguyễn Tuấn Kiệt, Trịnh Bá Đức, Đinh Huy Hoàng).</li>
+    <li><strong>Thời gian thực hiện:</strong> Tháng 11/2026 — Hà Nội, năm 2026.</li>
+  </ul>
+
+  <h3>1. Danh sách thành viên và phân công nhiệm vụ</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Họ và tên</th>
+        <th>Vai trò chính</th>
+        <th>Nhiệm vụ cụ thể</th>
+        <th>Công cụ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1</strong></td>
+        <td><strong>Trần Phương Linh</strong></td>
+        <td>Tổng hợp nội dung</td>
+        <td>Tổng hợp báo cáo, xây dựng quy trình video, phối hợp dựng và kiểm tra sản phẩm cuối.</td>
+        <td>CapCut, biên tập video</td>
+      </tr>
+      <tr>
+        <td><strong>2</strong></td>
+        <td><strong>Phạm Tuấn Anh</strong></td>
+        <td>Thực nghiệm ký âm, xướng âm</td>
+        <td>Thực nghiệm các thao tác tạo và chỉnh sửa bản nhạc; ghi nhận thao tác, ưu điểm và hạn chế.</td>
+        <td>Cả 2 app và website</td>
+      </tr>
+      <tr>
+        <td><strong>3</strong></td>
+        <td><strong>Nguyễn Tuấn Kiệt</strong></td>
+        <td>Đánh giá và minh chứng</td>
+        <td>Tìm hiểu các bài tập, chức năng nhận diện cao độ và phản hồi khi luyện tập.</td>
+        <td>Sight Singing</td>
+      </tr>
+      <tr>
+        <td><strong>4</strong></td>
+        <td><strong>Trịnh Bá Đức</strong></td>
+        <td>Đánh giá và minh chứng</td>
+        <td>Tổng hợp lợi ích, hạn chế, khó khăn; chuẩn bị ảnh minh chứng và đề xuất cải thiện.</td>
+        <td>Hai website</td>
+      </tr>
+      <tr>
+        <td><strong>5</strong></td>
+        <td><strong>Đinh Huy Hoàng</strong></td>
+        <td>Tổng hợp bài báo cáo</td>
+        <td>Biên soạn báo cáo: tổng hợp nội dung thực nghiệm của các thành viên, phân tích lợi ích và hạn chế của hai website, trình bày khó khăn – giải pháp, biên soạn và hoàn thiện báo cáo.</td>
+        <td>Google Docs</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h3>2. Lý do chọn dự án</h3>
+  <ul class="bullets">
+    <li><strong>Thực trạng học tập âm nhạc:</strong> Người học nhạc thường gặp khó khăn trong việc ghi chép, chỉnh sửa bản nhạc, luyện đọc nhạc và kiểm tra độ chính xác về cao độ. Việc sử dụng các phương pháp truyền thống đôi khi đòi hỏi nhiều thời gian, tài liệu hoặc sự hướng dẫn trực tiếp.</li>
+    <li><strong>Tính thiết thực của công nghệ số:</strong> Các nền tảng trực tuyến hỗ trợ ký âm và luyện xướng âm tạo điều kiện để người học tiếp cận công cụ học tập ngay trên máy tính hoặc thiết bị cá nhân. Những công cụ này có thể hỗ trợ quá trình luyện tập, kiểm tra, chỉnh sửa và lưu trữ tài liệu âm nhạc.</li>
+    <li><strong>Lý do lựa chọn hai công cụ:</strong> SazMate – Music Notation được lựa chọn để tìm hiểu hoạt động tạo và chỉnh sửa bản nhạc trên môi trường số; Sight Singing được lựa chọn để khảo sát khả năng hỗ trợ luyện đọc nhạc, xướng âm và phản hồi cao độ. Hai công cụ có chức năng bổ trợ nhau trong quá trình học tập âm nhạc.</li>
+  </ul>
+
+  <h3>3. Mục tiêu dự án</h3>
+  <ul class="bullets">
+    <li><strong>Mục tiêu chuyên môn:</strong> Khảo sát và thực nghiệm một số chức năng của công cụ ký âm và luyện xướng âm; tìm hiểu cách các nền tảng hỗ trợ người học trong quá trình tiếp cận, luyện tập và phát triển kỹ năng âm nhạc.</li>
+    <li><strong>Mục tiêu công nghệ:</strong> Thực hành sử dụng website trực tuyến, ghi nhận quy trình thao tác, đánh giá trải nghiệm, ưu điểm, hạn chế và khả năng ứng dụng thực tế.</li>
+    <li><strong>Mục tiêu sản phẩm:</strong> Hoàn thiện video thực nghiệm có minh họa thao tác sử dụng hai website, kết hợp phần trình bày và đánh giá; hoàn thiện báo cáo quá trình thực hiện.</li>
+  </ul>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Quy trình &amp; Báo cáo thực nghiệm chi tiết</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>4. Tổng quan quy trình thực nghiệm và tiến độ</h3>
+  <h4>4.1. Sơ đồ quy trình</h4>
+  <blockquote>
+    <strong>Bước 1:</strong> Tìm hiểu yêu cầu và lựa chọn công cụ → <strong>Bước 2:</strong> Thực nghiệm SazMate → <strong>Bước 3:</strong> Thực nghiệm Sight Singing → <strong>Bước 4:</strong> Tổng hợp, so sánh và đánh giá → <strong>Bước 5:</strong> Quay, dựng và hoàn thiện video.
+  </blockquote>
+
+  <h4>4.2. Nội dung thực nghiệm</h4>
+  <ul class="bullets">
+    <li><strong>Công cụ thứ nhất – SazMate Music Notation:</strong> Khảo sát giao diện và thao tác tạo, nhập, chỉnh sửa, phát lại và xuất bản nhạc.</li>
+    <li><strong>Công cụ thứ hai – Sight Singing:</strong> Khảo sát hoạt động luyện xướng âm, phản hồi nhận diện cao độ và các dạng bài tập được cung cấp trên website.</li>
+    <li><strong>Đánh giá:</strong> Đối chiếu mục đích sử dụng, tính tiện lợi, khả năng hỗ trợ học tập, hạn chế và các đề xuất cải thiện.</li>
+  </ul>
+
+  <h3>5. Báo cáo chi tiết quá trình thực nghiệm</h3>
+
+  <h4>5.1. Thực nghiệm công cụ ký âm SazMate – Music Notation</h4>
+  <ul class="bullets">
+    <li><strong>Công cụ sử dụng:</strong> SazMate – Music Notation (<a href="https://sazmate.app/music-notation/" target="_blank" rel="noopener">https://sazmate.app/music-notation/</a>).</li>
+    <li><strong>Mục tiêu thực nghiệm:</strong> Khảo sát khả năng tạo, chỉnh sửa, nghe lại và xuất bản nhạc bằng công cụ ký âm trực tuyến.</li>
+  </ul>
+  <p><strong>Quy trình thao tác dự kiến/ghi nhận khi thực nghiệm:</strong></p>
+  <ol class="steps">
+    <li>Truy cập website và tìm hiểu giao diện, các khu vực thao tác chính.</li>
+    <li>Tạo bản nhạc mới; thiết lập các yếu tố cơ bản như khóa nhạc, nhịp, hóa biểu hoặc các thông số phù hợp với bài thực hành.</li>
+    <li>Nhập nốt nhạc, trường độ và các ký hiệu cần thiết; thử chỉnh sửa và kiểm tra thao tác.</li>
+    <li>Sử dụng chức năng phát lại để nghe và rà soát bản nhạc; điều chỉnh nếu phát hiện sai sót.</li>
+    <li>Tìm hiểu chức năng xuất bản nhạc, chẳng hạn PDF hoặc MusicXML, nếu có thể thực hiện trong phiên thử nghiệm.</li>
+  </ol>
+  <p><strong>Kết quả thực nghiệm:</strong> Sau khi hoàn thành thao tác, nhóm ghi nhận khả năng sử dụng, các chức năng đã thử, mức độ thuận tiện và những vấn đề phát sinh. Kết quả cụ thể được đối chiếu trực tiếp qua ảnh và video thực nghiệm.</p>
+  <figure class="product-shot">
+    <img src="assets/img/sazmate.webp" alt="Giao diện SazMate và quá trình nhập/chỉnh sửa bản nhạc" loading="lazy">
+    <figcaption><strong>Hình 1.</strong> Giao diện SazMate và quá trình nhập/chỉnh sửa bản nhạc.</figcaption>
+  </figure>
+
+  <h4>5.2. Thực nghiệm công cụ luyện xướng âm Sight Singing</h4>
+  <ul class="bullets">
+    <li><strong>Công cụ sử dụng:</strong> Sight Singing (<a href="https://www.sightsinging.app/" target="_blank" rel="noopener">https://www.sightsinging.app/</a>).</li>
+    <li><strong>Mục tiêu thực nghiệm:</strong> Khảo sát khả năng hỗ trợ luyện đọc nhạc, hát theo cao độ và nhận phản hồi khi thực hành.</li>
+  </ul>
+  <p><strong>Quy trình thao tác dự kiến/ghi nhận khi thực nghiệm:</strong></p>
+  <ol class="steps">
+    <li>Truy cập website, tìm hiểu giao diện và các lựa chọn luyện tập.</li>
+    <li>Chọn một bài tập hoặc nội dung luyện xướng âm phù hợp với trình độ.</li>
+    <li>Thực hiện bài tập bằng giọng hát, cho phép công cụ sử dụng micro nếu chức năng yêu cầu.</li>
+    <li>Quan sát phản hồi về cao độ hoặc kết quả luyện tập; thử lặp lại một nội dung để so sánh.</li>
+    <li>Ghi nhận trải nghiệm, độ dễ sử dụng, khả năng hỗ trợ tự luyện và các hạn chế.</li>
+  </ol>
+  <p><strong>Kết quả thực nghiệm:</strong> Nhóm tổng hợp các chức năng đã thử, phản hồi của website, mức độ hỗ trợ luyện tập và những điểm cần cải thiện. Kết quả cụ thể được xác nhận qua ảnh và video thực nghiệm.</p>
+  <figure class="product-shot">
+    <img src="assets/img/sight-singing.webp" alt="Giao diện Sight Singing và quá trình thực hiện bài luyện xướng âm" loading="lazy">
+    <figcaption><strong>Hình 2.</strong> Giao diện Sight Singing và quá trình thực hiện bài luyện xướng âm.</figcaption>
+  </figure>
+
+  <h4>5.3. Tổng hợp và hoàn thiện video thực nghiệm</h4>
+  <ul class="bullets">
+    <li><strong>Công cụ dựng video:</strong> CapCut.</li>
+    <li><strong>Mục tiêu:</strong> Kết nối các phần giới thiệu, thao tác thực nghiệm và đánh giá thành video có bố cục rõ ràng, dễ theo dõi.</li>
+  </ul>
+  <p><strong>Quy trình thực hiện:</strong></p>
+  <ol class="steps">
+    <li>Tổng hợp video quay màn hình và các tư liệu minh chứng từ thành viên.</li>
+    <li>Sắp xếp nội dung theo trình tự giới thiệu – thao tác – đánh giá – kết luận.</li>
+    <li>Bổ sung tiêu đề, lời thuyết minh, phụ đề hoặc hình minh họa cần thiết.</li>
+    <li>Kiểm tra hình ảnh, âm thanh và xuất video theo yêu cầu học phần.</li>
+  </ol>
+  <p><strong>Kết quả:</strong> Hoàn thiện video thực nghiệm dài khoảng <strong>7 phút</strong>, dựng và xuất hoàn chỉnh bằng CapCut theo đúng bố cục đề tài.</p>
+  <figure class="product-shot">
+    <img src="assets/img/capcut.webp" alt="Ảnh quá trình dựng video thực nghiệm trên CapCut" loading="lazy">
+    <figcaption><strong>Hình 3.</strong> Ảnh quá trình dựng video / sản phẩm video thực nghiệm trên CapCut (7 phút).</figcaption>
+  </figure>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Đánh giá hiệu quả &amp; Khó khăn – Giải pháp</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>6. Đánh giá hiệu quả thực nghiệm</h3>
+  <p>Việc sử dụng các website được xem xét trên cơ sở khả năng hỗ trợ học tập và thao tác thực tế, thay vì khẳng định mức độ hiệu quả tuyệt đối khi chưa có số liệu đo lường.</p>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Tiêu chí</th>
+        <th>Cách làm truyền thống</th>
+        <th>Ứng dụng công cụ số</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Ghi chép bản nhạc</strong></td>
+        <td>Có thể viết bằng tay; việc sửa đổi hoặc lưu nhiều phiên bản cần thao tác thủ công.</td>
+        <td>SazMate hỗ trợ nhập, chỉnh sửa và phát lại bản nhạc trên môi trường trực tuyến.</td>
+      </tr>
+      <tr>
+        <td><strong>Kiểm tra bản nhạc</strong></td>
+        <td>Người học tự đọc, nhờ người khác kiểm tra hoặc sử dụng nhạc cụ để đối chiếu.</td>
+        <td>Có thể dùng chức năng phát lại để kiểm tra một phần kết quả nhập liệu.</td>
+      </tr>
+      <tr>
+        <td><strong>Luyện xướng âm</strong></td>
+        <td>Tập theo giáo viên, bản nhạc, đàn hoặc tài liệu ghi âm; phản hồi có thể phụ thuộc người hướng dẫn.</td>
+        <td>Sight Singing có thể hỗ trợ nhận diện/phản hồi cao độ trong quá trình luyện tập theo chức năng của nền tảng.</td>
+      </tr>
+      <tr>
+        <td><strong>Tính chủ động</strong></td>
+        <td>Phụ thuộc vào tài liệu, lịch học và phương pháp tự luyện.</td>
+        <td>Có thể tiếp cận công cụ trực tuyến để luyện tập hoặc thao tác khi có thiết bị và kết nối phù hợp.</td>
+      </tr>
+      <tr>
+        <td><strong>Giới hạn</strong></td>
+        <td>Việc sửa, kiểm tra và theo dõi tiến độ có thể tốn thời gian.</td>
+        <td>Công cụ vẫn cần người dùng có kiến thức, kiểm tra kết quả và không thay thế hoàn toàn hướng dẫn chuyên môn.</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h4>6.1. Lợi ích của các công cụ</h4>
+  <ul class="bullets">
+    <li><strong>Hỗ trợ thao tác học tập trên môi trường số:</strong> Người học có thể sử dụng các nền tảng trực tuyến để nhập, sửa, nghe lại bản nhạc và thực hành xướng âm.</li>
+    <li><strong>Tăng tính chủ động:</strong> Người học có thể tự thử nghiệm các thao tác và luyện tập một số nội dung ngoài giờ học, tùy theo điều kiện thiết bị.</li>
+    <li><strong>Hỗ trợ kiểm tra và phản hồi:</strong> Chức năng phát lại bản nhạc hoặc phản hồi cao độ giúp người học có thêm căn cứ để rà soát kết quả.</li>
+    <li><strong>Tính bổ trợ:</strong> Hai công cụ có mục đích khác nhau nhưng có thể kết hợp trong quá trình học nhạc — một công cụ hỗ trợ ký âm, công cụ còn lại hỗ trợ luyện đọc và thể hiện cao độ.</li>
+  </ul>
+
+  <h4>6.2. Hạn chế của các công cụ</h4>
+  <ul class="bullets">
+    <li><strong>SazMate:</strong> Người dùng vẫn cần kiến thức nhạc lý cơ bản để nhập và chỉnh sửa bản nhạc chính xác. Công cụ ký âm không tự đảm bảo rằng nội dung âm nhạc người dùng nhập là đúng.</li>
+    <li><strong>Sight Singing:</strong> Kết quả nhận diện giọng hát có thể chịu ảnh hưởng bởi chất lượng micro, môi trường âm thanh và cách thực hiện bài tập. Phản hồi từ công cụ không thay thế đánh giá chuyên môn về kỹ thuật thanh nhạc.</li>
+    <li><strong>Cả hai nền tảng:</strong> Khả năng sử dụng phụ thuộc vào thiết bị, kết nối và sự thành thạo thao tác. Các tính năng, điều kiện miễn phí hoặc trả phí có thể thay đổi.</li>
+    <li><strong>Không nên đồng nhất công nghệ số với AI:</strong> Trong phạm vi khảo sát, nhóm cần kiểm tra và chỉ mô tả các chức năng AI nếu có bằng chứng rõ ràng từ website hoặc quá trình thực nghiệm.</li>
+  </ul>
+
+  <h3>7. Những khó khăn và giải pháp khắc phục</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Khó khăn có thể gặp</th>
+        <th>Giải pháp</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1</strong></td>
+        <td>Thành viên chưa quen giao diện hoặc thuật ngữ của công cụ.</td>
+        <td>Tìm hiểu hướng dẫn, thử thao tác trên bài tập đơn giản trước khi quay video.</td>
+      </tr>
+      <tr>
+        <td><strong>2</strong></td>
+        <td>Khó ghi nhận thao tác rõ ràng hoặc ảnh minh chứng chưa đầy đủ.</td>
+        <td>Thống nhất nội dung cần ghi hình; chụp ảnh theo từng bước và kiểm tra trước khi tổng hợp.</td>
+      </tr>
+      <tr>
+        <td><strong>3</strong></td>
+        <td>Môi trường thu âm ảnh hưởng việc luyện xướng âm.</td>
+        <td>Chọn không gian yên tĩnh, kiểm tra micro và thử nghiệm trước khi ghi hình.</td>
+      </tr>
+      <tr>
+        <td><strong>4</strong></td>
+        <td>Các phần nội dung video có thể thiếu đồng nhất.</td>
+        <td>Thống nhất cấu trúc, thời lượng tương đối, cách trình bày và định dạng tư liệu.</td>
+      </tr>
+      <tr>
+        <td><strong>5</strong></td>
+        <td>Một số chức năng có thể giới hạn hoặc thay đổi theo phiên bản.</td>
+        <td>Ghi nhận chính xác những gì nhóm thực tế truy cập và thử nghiệm; không khẳng định chức năng chưa kiểm chứng.</td>
+      </tr>
+    </tbody>
+  </table></div>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">04</span><h2>Kết luận</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>8. Kết luận</h3>
+  <p>Qua quá trình tìm hiểu và thực nghiệm hai nền tảng <strong>SazMate – Music Notation</strong> và <strong>Sight Singing</strong>, nhóm hướng tới việc làm rõ vai trò của công nghệ số trong hỗ trợ học tập và thực hành âm nhạc. SazMate cung cấp môi trường thao tác ký âm, chỉnh sửa và phát lại bản nhạc; Sight Singing hướng tới hỗ trợ luyện đọc nhạc và kiểm tra cao độ trong quá trình luyện tập.</p>
+  <p>Các công cụ số có thể giúp người học chủ động hơn, thuận tiện tiếp cận một số thao tác và có thêm phương tiện rà soát kết quả. Tuy nhiên, hiệu quả sử dụng phụ thuộc vào kiến thức nền, khả năng thao tác, điều kiện thiết bị và việc kiểm tra kết quả. Công nghệ không thay thế tư duy âm nhạc, sự luyện tập thường xuyên hay vai trò hướng dẫn của giáo viên.</p>
+  <p>Nhóm nhận thấy việc lựa chọn và sử dụng công cụ phù hợp với mục tiêu học tập là yếu tố quan trọng. Trong tương lai, các nền tảng có thể tiếp tục được cải thiện về trải nghiệm người dùng, hỗ trợ ngôn ngữ, khả năng cá nhân hóa và tích hợp các công nghệ phân tích thông minh, góp phần nâng cao hiệu quả học tập âm nhạc.</p>
+  <blockquote>
+    <strong>NHÓM THỰC HIỆN – HỌC PHẦN INF2501_12</strong><br>
+    Xin chân thành cảm ơn thầy <strong>Vũ Việt Hoàng</strong>.
+  </blockquote>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a href="bai-4.html"><span class="nav-kicker">← Bài trước</span><span class="nav-title">04 · Công cụ hợp tác trực tuyến</span></a>
+      <a href="bai-6.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">06 · Sử dụng AI có trách nhiệm</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

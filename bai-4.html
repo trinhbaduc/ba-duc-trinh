@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 04 — Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm | Trịnh Bá Đức</title>
+  <meta name="description" content="Báo cáo nhóm 1 (INF2501_12): Tổ chức và quản lý cuộc họp trực tuyến với chủ đề Có nên sử dụng AI để sáng tác âm nhạc?">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 04 — Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm | Trịnh Bá Đức">
+  <meta property="og:description" content="Báo cáo nhóm 1 (INF2501_12): Tổ chức và quản lý cuộc họp trực tuyến với chủ đề Có nên sử dụng AI để sáng tác âm nhạc?">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html" aria-current="page"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết prompt hiệu quả</a>
+      <a href="bai-4.html" aria-current="page"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--photo">
+  <div class="head-bg"><img src="assets/img/band-live.webp" alt=""></div>
+  <span class="head-index" aria-hidden="true">04</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 4 — Giao tiếp và hợp tác trong môi trường số</span>
+      <span class="pts-badge"><b>0,5</b> điểm</span>
+    </div>
+    <h1 data-head>Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h1>
+    <p class="sub" data-head>Báo cáo nhóm 1 (INF2501_12) — Tổ chức và quản lý cuộc họp trực tuyến: Có nên sử dụng AI để sáng tác âm nhạc?</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu &amp; Chương trình nghị sự</h2></div>
+      <div class="body">
+<div class="tools">
+  <span class="tool"><b>Google Meet</b> · họp trực tuyến</span>
+  <span class="tool"><b>Google Docs</b> · soạn thảo chung</span>
+  <span class="tool"><b>Google Drive</b> · lưu trữ tài liệu</span>
+  <span class="tool tool--ai"><b>Suno · AIVA · ChatGPT</b> · công cụ phân tích</span>
+</div>
+<div class="report-actions">
+  <a class="btn" href="https://docs.google.com/document/d/1eA4bQnVK-Lz6pwr3rUKl84efFc2SZF4khxwoVWPtA40/edit" target="_blank" rel="noopener">Mở bản gốc trên Google Docs</a>
+</div>
+
+<div class="product">
+  <h3>1. Mục tiêu cuộc họp</h3>
+  <p>Cuộc họp được tổ chức nhằm trao đổi, phân tích một cách khách quan về khả năng ứng dụng trí tuệ nhân tạo (AI) trong hoạt động sáng tác âm nhạc, từ đó xác định những lợi ích, hạn chế và nguyên tắc sử dụng AI phù hợp đối với sinh viên âm nhạc.</p>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Nhóm mục tiêu</th>
+        <th>Nội dung</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Kiến thức</strong></td><td>Nhận biết khái niệm AI tạo sinh và các hình thức AI hỗ trợ sáng tác âm nhạc.</td></tr>
+      <tr><td><strong>Kỹ năng</strong></td><td>Biết đặt yêu cầu, lựa chọn công cụ và sử dụng kết quả AI như tư liệu tham khảo.</td></tr>
+      <tr><td><strong>Phân tích</strong></td><td>Đánh giá cơ hội, hạn chế, vấn đề bản quyền và tính sáng tạo của âm nhạc do AI hỗ trợ.</td></tr>
+      <tr><td><strong>Vận dụng</strong></td><td>Đề xuất quy trình sáng tác có sử dụng AI nhưng vẫn bảo đảm vai trò chủ động của con người.</td></tr>
+      <tr><td><strong>Hợp tác</strong></td><td>Rèn luyện kỹ năng tổ chức, điều phối và tham gia cuộc họp trực tuyến.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>Sản phẩm đầu ra của cuộc họp</h4>
+  <ul class="bullets">
+    <li>Một chương trình nghị sự.</li>
+    <li>Một cuộc họp trực tuyến kéo dài 20–30 phút.</li>
+    <li>Một biên bản cuộc họp.</li>
+    <li>Một bản tổng hợp các quyết định và nhiệm vụ.</li>
+    <li>Đánh giá đóng góp của từng thành viên.</li>
+    <li>Báo cáo nhóm và tài liệu minh chứng.</li>
+  </ul>
+
+  <h3>2. Chương trình nghị sự cuộc họp</h3>
+  <p>Cuộc họp tập trung vào câu hỏi trọng tâm: <em>AI nên được xem là công cụ hỗ trợ hay có thể thay thế con người trong sáng tác âm nhạc?</em> Các nội dung được sắp xếp theo trình tự từ nhận diện vấn đề đến thảo luận và thống nhất giải pháp.</p>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Thời lượng</th>
+        <th>Nội dung</th>
+        <th>Người phụ trách</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>3 phút</strong></td><td>Ổn định, giới thiệu mục tiêu và quy tắc cuộc họp.</td><td>Nhóm trưởng</td></tr>
+      <tr><td><strong>5 phút</strong></td><td>Trình bày khái quát về AI trong sáng tác âm nhạc.</td><td>Người trình bày</td></tr>
+      <tr><td><strong>7 phút</strong></td><td>Phân tích lợi ích và khả năng ứng dụng của AI.</td><td>Thành viên nghiên cứu 1</td></tr>
+      <tr><td><strong>7 phút</strong></td><td>Thảo luận hạn chế, bản quyền, đạo đức và nguy cơ phụ thuộc.</td><td>Thành viên nghiên cứu 2</td></tr>
+      <tr><td><strong>5 phút</strong></td><td>Đề xuất quan điểm và quy trình sử dụng AI hợp lý.</td><td>Cả nhóm</td></tr>
+      <tr><td><strong>3 phút</strong></td><td>Tổng kết, phân công nhiệm vụ và kết thúc.</td><td>Nhóm trưởng, thư ký</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>2.1. Câu hỏi định hướng thảo luận</h4>
+  <ol class="steps">
+    <li>AI có thể hỗ trợ người sáng tác ở những công đoạn nào: tìm ý tưởng, viết giai điệu, hòa âm, phối khí hay sản xuất bản thu?</li>
+    <li>Việc sử dụng AI có làm giảm tính độc đáo và dấu ấn cá nhân của tác phẩm không?</li>
+    <li>Những rủi ro nào có thể phát sinh liên quan đến dữ liệu huấn luyện, quyền tác giả và quyền liên quan?</li>
+    <li>Trong học tập, sinh viên nên sử dụng AI ở mức độ nào để vừa tận dụng công nghệ vừa phát triển năng lực âm nhạc?</li>
+    <li>Những nguyên tắc nào cần được thống nhất khi công bố một tác phẩm có sự hỗ trợ của AI?</li>
+  </ol>
+
+  <h4>2.2. Kết quả mong đợi</h4>
+  <p>Sau cuộc họp, các thành viên có thể đưa ra quan điểm dựa trên lập luận thay vì chỉ đồng tình hoặc phản đối AI. Nhóm hướng đến kết luận cân bằng: có thể sử dụng AI như một công cụ hỗ trợ sáng tạo, nhưng con người cần giữ vai trò quyết định về ý tưởng, lựa chọn nghệ thuật, chỉnh sửa và trách nhiệm đối với sản phẩm cuối cùng.</p>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Kế hoạch tổ chức &amp; Phân công vai trò</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>3.1. Lựa chọn nền tảng</h3>
+  <p>Nhóm lựa chọn <strong>Google Meet</strong> làm nền tảng tổ chức cuộc họp vì các ưu điểm phù hợp với làm việc nhóm trực tuyến:</p>
+  <ul class="bullets">
+    <li>Có thể sử dụng trên máy tính và điện thoại có kết nối Internet.</li>
+    <li>Thuận tiện tham gia thông qua đường liên kết cuộc họp.</li>
+    <li>Hỗ trợ trao đổi trực tiếp bằng âm thanh và hình ảnh.</li>
+    <li>Có chức năng chia sẻ màn hình để trình bày slide, bản nhạc hoặc ví dụ âm thanh.</li>
+    <li>Phù hợp với việc thảo luận nhóm khi các thành viên ở nhiều địa điểm khác nhau.</li>
+    <li>Có thể kết hợp với Google Drive và Google Docs để lưu trữ tài liệu, biên bản.</li>
+  </ul>
+
+  <h3>3.2. Thời gian và quy mô</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Nội dung</th>
+        <th>Thông tin</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Số lượng</strong></td><td>05 thành viên.</td></tr>
+      <tr><td><strong>Thời lượng dự kiến</strong></td><td>30 phút.</td></tr>
+      <tr><td><strong>Hình thức</strong></td><td>Họp trực tuyến.</td></tr>
+      <tr><td><strong>Địa điểm</strong></td><td>Mỗi thành viên tham gia tại địa điểm cá nhân.</td></tr>
+      <tr><td><strong>Nền tảng</strong></td><td>Google Meet.</td></tr>
+      <tr><td><strong>Chủ đề</strong></td><td>Có nên sử dụng AI để sáng tác âm nhạc?</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.3. Phân công vai trò</h3>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Thành viên</th>
+        <th>Vai trò</th>
+        <th>Nhiệm vụ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Trịnh Bá Đức</strong></td><td>Nhóm trưởng</td><td>Phân công công việc, quản lý tiến độ và kiểm tra kết quả của nhóm.</td></tr>
+      <tr><td><strong>Trần Phương Linh</strong></td><td>Thư ký</td><td>Ghi chép nội dung, tổng hợp ý kiến và viết biên bản cuộc họp.</td></tr>
+      <tr><td><strong>Đinh Huy Hoàng</strong></td><td>Người trình bày</td><td>Giới thiệu chủ đề và nội dung chính.</td></tr>
+      <tr><td><strong>Nguyễn Tuấn Kiệt</strong></td><td>Thành viên nghiên cứu</td><td>Tìm hiểu lợi ích và tác hại của AI trong sáng tác âm nhạc.</td></tr>
+      <tr><td><strong>Phạm Tuấn Anh</strong></td><td>Thành viên nghiên cứu</td><td>Tìm kiếm, trải nghiệm và đánh giá các công cụ AI sáng tác nhạc.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.4. Chuẩn bị trước cuộc họp</h3>
+  <div class="diff">
+    <div class="diff-item">
+      <div class="q">Về thiết bị</div>
+      <div class="a">
+        <ul class="bullets">
+          <li>Máy tính hoặc điện thoại có kết nối Internet ổn định.</li>
+          <li>Tai nghe và micro để hạn chế tạp âm; camera nếu có.</li>
+          <li>Kiểm tra trình duyệt, tài khoản Google và đường dẫn tham gia.</li>
+          <li>Chuẩn bị loa hoặc tai nghe để nghe các ví dụ âm thanh được chia sẻ.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="diff-item">
+      <div class="q">Về tài liệu</div>
+      <div class="a">
+        <ul class="bullets">
+          <li>Slide trình bày chủ đề, danh sách thành viên và bảng phân công nhiệm vụ.</li>
+          <li>Chương trình nghị sự và mẫu biên bản cuộc họp.</li>
+          <li>Một số ví dụ minh họa về AI hỗ trợ tạo giai điệu, hòa âm hoặc âm thanh.</li>
+          <li>Danh sách câu hỏi thảo luận và tài liệu tham khảo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="diff-item">
+      <div class="q">Về nguyên tắc tham gia</div>
+      <div class="a">
+        <ul class="bullets">
+          <li>Tham gia đúng giờ và sử dụng tên hiển thị rõ ràng.</li>
+          <li>Tắt micro khi không phát biểu để tránh tiếng ồn.</li>
+          <li>Không ngắt lời người khác; tôn trọng ý kiến khác biệt.</li>
+          <li>Phát biểu ngắn gọn, có dẫn chứng và tập trung vào chủ đề.</li>
+          <li>Không chia sẻ sản phẩm hoặc dữ liệu của người khác khi chưa được phép.</li>
+          <li>Thư ký ghi lại các ý kiến quan trọng và kết luận đã thống nhất.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Nội dung chuyên môn: AI trong sáng tác âm nhạc</h2></div>
+      <div class="body">
+<div class="product">
+  <p>Đây là phần trọng tâm của bài tập. Nhóm không chỉ nêu tên các công cụ AI mà làm rõ AI có thể tham gia vào công đoạn nào, cách con người kiểm soát kết quả và những vấn đề cần cân nhắc khi sử dụng.</p>
+
+  <h3>4.1. Khái quát về AI trong sáng tác âm nhạc</h3>
+  <p>Trí tuệ nhân tạo (Artificial Intelligence – AI) là lĩnh vực công nghệ phát triển các hệ thống có khả năng thực hiện một số nhiệm vụ thường đòi hỏi trí tuệ con người, chẳng hạn nhận diện mẫu, xử lý ngôn ngữ, dự đoán và tạo nội dung. Trong âm nhạc, các hệ thống AI có thể phân tích dữ liệu âm thanh, nhận diện cấu trúc, tạo giai điệu, đề xuất hòa âm, tạo phần đệm hoặc hỗ trợ xử lý bản thu.</p>
+  <p>AI tạo sinh trong âm nhạc thường nhận yêu cầu bằng văn bản, thông số hoặc dữ liệu âm thanh, sau đó tạo ra một kết quả mới theo mô hình đã học. Tuy nhiên, kết quả được tạo ra không tự động đồng nghĩa với một tác phẩm hoàn chỉnh có giá trị nghệ thuật. Việc lựa chọn, chỉnh sửa, biểu đạt cảm xúc và định hình phong cách vẫn cần sự đánh giá của người sáng tác.</p>
+
+  <h3>4.2. Những công đoạn AI có thể hỗ trợ</h3>
+  <ol class="steps">
+    <li><strong>Tìm kiếm ý tưởng và cảm hứng:</strong> Khi người sáng tác chưa xác định được hướng phát triển, AI có thể gợi ý chủ đề, bầu không khí, nhịp độ, nhạc cụ hoặc hình ảnh âm nhạc phù hợp (ví dụ: bản nhạc piano sắc thái yên bình, mở đầu nhẹ nhàng và cao trào ở đoạn giữa).</li>
+    <li><strong>Gợi ý giai điệu và mô-típ:</strong> Một số công cụ tạo các câu nhạc ngắn dựa trên mô tả hoặc thông số đầu vào làm chất liệu ban đầu để người sáng tác biến đổi cao độ, tiết tấu, cấu trúc câu và phát triển chủ đề riêng.</li>
+    <li><strong>Hỗ trợ hòa âm và phối khí:</strong> Đề xuất tiến trình hợp âm, cách phân bố nhạc cụ hoặc màu sắc âm thanh để so sánh; người sáng tác kiểm tra sự phù hợp về giọng, chức năng hòa âm, phong cách và cảm xúc.</li>
+    <li><strong>Hỗ trợ sản xuất và xử lý âm thanh:</strong> Hỗ trợ tách nguồn âm, giảm tạp âm, cân bằng âm lượng, chỉnh sửa giọng hát hoặc đề xuất cách xử lý bản thu nhằm tiết kiệm thời gian ở các thao tác kỹ thuật, nhưng vẫn cần nghe kiểm tra và điều chỉnh.</li>
+    <li><strong>Học tập và nghiên cứu âm nhạc:</strong> Giải thích thuật ngữ, tìm hiểu phong cách, tạo bài tập nhạc lý hoặc gợi ý cách phân tích tác phẩm; cần đối chiếu với giáo trình và hướng dẫn của giảng viên, không xem câu trả lời của AI là nguồn kiến thức tuyệt đối.</li>
+  </ol>
+
+  <h3>4.3. Một số công cụ AI và cách ứng dụng</h3>
+  <p>Nhóm lựa chọn ba công cụ tiêu biểu để minh họa các hướng ứng dụng khác nhau (tính năng, điều kiện sử dụng và phạm vi quyền có thể thay đổi theo phiên bản và điều khoản dịch vụ).</p>
+
+  <h4>Công cụ 1: Suno — Tạo nhạc từ mô tả</h4>
+  <p><strong>Khái niệm:</strong> Nền tảng AI tạo nhạc từ yêu cầu người dùng thông qua mô tả thể loại, tâm trạng, chủ đề hoặc lời ca.</p>
+  <p><strong>Ví dụ thực tế:</strong> Sinh viên muốn xây dựng ý tưởng cho ca khúc pop nhẹ nhàng về tuổi học trò có thể mô tả chủ đề, nhịp độ vừa phải và màu sắc piano – guitar để nghe thử bản phác thảo, sau đó đánh giá giai điệu, chỉnh sửa phần chưa phù hợp và chọn phần muốn phát triển.</p>
+  <ul class="bullets">
+    <li><strong>Ứng dụng:</strong> Thử nghiệm nhanh ý tưởng theo mô tả; tham khảo cách kết hợp phong cách, nhịp độ, nhạc cụ; tạo bản phác thảo để thảo luận cấu trúc; so sánh nhiều hướng thể hiện cho cùng một chủ đề.</li>
+    <li><strong>Ưu điểm:</strong> Hình dung nhanh ý tưởng dưới dạng âm thanh; thử nhiều phương án thể hiện; hữu ích khi cần bản phác thảo để trao đổi.</li>
+    <li><strong>Hạn chế:</strong> Kết quả có thể chưa đúng yêu cầu nghệ thuật hoặc cấu trúc; khó kiểm soát chi tiết giai điệu và phối khí; cần xem xét điều khoản sử dụng, quyền khai thác và nguồn dữ liệu liên quan.</li>
+  </ul>
+
+  <h4>Công cụ 2: AIVA — Hỗ trợ tạo nhạc theo phong cách</h4>
+  <p><strong>Khái niệm:</strong> Công cụ AI hỗ trợ tạo nhạc nền, nhạc không lời và sáng tác theo phong cách hoặc mục đích nhất định.</p>
+  <p><strong>Ví dụ thực tế:</strong> Sinh viên cần nhạc nền trang trọng, tích cực cho video giới thiệu khoa âm nhạc có thể tạo bản không lời làm tư liệu tham khảo, sau đó kiểm tra cấu trúc, mức độ phù hợp và quyền sử dụng trước khi đưa vào sản phẩm.</p>
+  <ul class="bullets">
+    <li><strong>Ứng dụng:</strong> Thử tạo nhạc không lời cho video hoặc sản phẩm đa phương tiện; tham khảo cách phát triển chủ đề và không khí; tạo chất liệu ban đầu để biên tập, phối lại; khám phá phương án cho tình huống cụ thể.</li>
+    <li><strong>Ưu điểm:</strong> Hỗ trợ khởi đầu xây dựng nhạc nền; tạo nhiều phương án để lựa chọn; giúp người học quan sát cách tổ chức chất liệu âm nhạc.</li>
+    <li><strong>Hạn chế:</strong> Dễ mang tính khuôn mẫu nếu đầu vào chung chung; cần kiến thức để đánh giá hòa âm và hình thức; quyền thương mại hoặc quyền sở hữu phụ thuộc gói dịch vụ.</li>
+  </ul>
+
+  <h4>Công cụ 3: ChatGPT — Hỗ trợ phát triển ý tưởng và kiến thức</h4>
+  <p><strong>Khái niệm:</strong> Công cụ AI xử lý ngôn ngữ hỗ trợ xây dựng ý tưởng, giải thích kiến thức, lập kế hoạch và trao đổi các phương án sáng tác.</p>
+  <p><strong>Ví dụ thực tế:</strong> Khi sáng tác đoạn nhạc piano ngắn nhưng chưa xác định cấu trúc, sinh viên có thể đặt yêu cầu:</p>
+  <blockquote>
+    “Hãy đóng vai người hướng dẫn sáng tác âm nhạc. Gợi ý cấu trúc cho một tác phẩm piano dài khoảng 1 phút, mang sắc thái hoài niệm. Đề xuất ý tưởng chủ đề, nhịp độ, hình thức gồm các phần và một vài hướng hòa âm để tôi tự lựa chọn. Không viết thay toàn bộ tác phẩm.”
+  </blockquote>
+  <p>Sau khi nhận các phương án gợi ý, sinh viên cần tự thử nghiệm trên đàn, chọn ý tưởng phù hợp, điều chỉnh giai điệu và chịu trách nhiệm về quyết định nghệ thuật.</p>
+  <ul class="bullets">
+    <li><strong>Ứng dụng:</strong> Gợi ý chủ đề, hình ảnh, cấu trúc; đề xuất tiến trình hợp âm tham khảo; giải thích đặc điểm thể loại và phong cách; tạo câu hỏi tự đánh giá ý tưởng; hỗ trợ viết mô tả dự án hoặc kế hoạch hoàn thiện.</li>
+    <li><strong>Ưu điểm:</strong> Trao đổi liên tục để làm rõ ý tưởng; hệ thống hóa tư duy và kế hoạch sáng tác; hỗ trợ giải thích nhạc lý và thuật ngữ chuyên môn.</li>
+    <li><strong>Hạn chế:</strong> Có thể đưa ra gợi ý sai hoặc thiếu nhất quán về nhạc lý; không trực tiếp cảm nhận tác phẩm như nghệ sĩ; sao chép nguyên văn dễ làm tác phẩm thiếu dấu ấn cá nhân.</li>
+  </ul>
+
+  <h3>4.4. Lợi ích của việc sử dụng AI trong sáng tác âm nhạc</h3>
+  <ul class="bullets">
+    <li><strong>Khơi gợi cảm hứng:</strong> Cung cấp nhiều hướng phát triển khi người sáng tác gặp khó khăn trong việc tìm ý tưởng.</li>
+    <li><strong>Tiết kiệm thời gian:</strong> Thực hiện nhanh hơn một số thao tác phác thảo, thử nghiệm hoặc xử lý kỹ thuật.</li>
+    <li><strong>Mở rộng khả năng thử nghiệm:</strong> Dễ dàng so sánh nhiều cách phối khí, nhịp điệu hoặc màu sắc âm thanh.</li>
+    <li><strong>Hỗ trợ người mới học:</strong> Giúp tiếp cận thuật ngữ và quy trình sáng tác theo cách trực quan, dễ hiểu hơn.</li>
+    <li><strong>Tạo điều kiện tiếp cận công nghệ:</strong> Sinh viên có cơ hội làm quen với quy trình sản xuất âm nhạc hiện đại.</li>
+  </ul>
+
+  <h3>4.5. Hạn chế và những vấn đề cần cân nhắc</h3>
+  <div class="diff">
+    <div class="diff-item">
+      <div class="q">1. Nguy cơ làm giảm tính chủ động sáng tạo</div>
+      <div class="a">Phụ thuộc vào kết quả có sẵn do AI tạo ra sẽ thu hẹp quá trình tự tìm tòi, thử nghiệm và hình thành ngôn ngữ âm nhạc cá nhân; người học dễ chọn phương án nhanh thay vì kiên trì giải quyết bài toán sáng tác.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">2. Chất lượng và tính chính xác không đồng đều</div>
+      <div class="a">Giai điệu AI tạo ra có thể nghe hợp lý nhưng chưa chắc phù hợp về cấu trúc, hòa âm, phong cách hoặc yêu cầu biểu diễn; đôi khi lặp mô-típ, thiếu phát triển hoặc lệch mô tả.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">3. Vấn đề bản quyền và quyền sử dụng</div>
+      <div class="a">Cần tìm hiểu kỹ điều khoản nền tảng, quyền đối với đầu vào/đầu ra và quyền tác giả, quyền liên quan; không mặc định mọi sản phẩm do AI tạo ra đều dùng tự do hoặc khai thác thương mại được.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">4. Minh bạch trong quá trình sáng tác</div>
+      <div class="a">Khi AI tham gia đáng kể vào giai điệu, lời ca, hòa âm hoặc bản thu, người sáng tác cần công khai mức độ hỗ trợ trong bối cảnh học thuật, cuộc thi hoặc dự án có yêu cầu minh bạch.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">5. Nguy cơ đồng nhất hóa phong cách</div>
+      <div class="a">Nhiều người dùng chung công cụ và câu lệnh tương tự dễ tạo ra sản phẩm có màu sắc na ná nhau; cần đưa trải nghiệm, cảm xúc, kiến thức và lựa chọn cá nhân vào quá trình hoàn thiện.</div>
+    </div>
+    <div class="diff-item">
+      <div class="q">6. Trách nhiệm đối với sản phẩm cuối cùng</div>
+      <div class="a">Người sử dụng phải kiểm tra nội dung, nguồn tư liệu, tính phù hợp và quyền sử dụng trước khi công bố; không đổ toàn bộ trách nhiệm cho AI khi sản phẩm có sai sót hoặc xâm phạm quyền lợi người khác.</div>
+    </div>
+  </div>
+
+  <h3>4.6. Quan điểm thảo luận: Có nên sử dụng AI để sáng tác âm nhạc?</h3>
+  <p>Nhóm nhận thấy đây không phải câu hỏi chỉ có hai lựa chọn tuyệt đối là sử dụng hoặc không sử dụng, mà cần xem xét mục đích, mức độ tham gia của AI và vai trò của người sáng tác.</p>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Quan điểm</th>
+        <th>Lập luận chính</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Nên sử dụng có kiểm soát</strong></td><td>AI hỗ trợ tìm ý tưởng, thử nghiệm nhanh và xử lý một số công đoạn kỹ thuật; người sáng tác vẫn chủ động lựa chọn và chỉnh sửa.</td></tr>
+      <tr><td><strong>Không nên phụ thuộc</strong></td><td>Phụ thuộc vào AI có thể làm giảm khả năng tư duy âm nhạc, kỹ năng viết giai điệu, hòa âm và dấu ấn cá nhân.</td></tr>
+      <tr><td><strong>Cần quy định nguyên tắc</strong></td><td>Cần kiểm tra thông tin, tôn trọng bản quyền, minh bạch khi cần thiết và tuân thủ điều khoản của công cụ.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Quan điểm đề xuất của nhóm:</strong> Có thể sử dụng AI để hỗ trợ sáng tác âm nhạc, nhưng không nên xem AI là chủ thể thay thế hoàn toàn người nghệ sĩ. AI phù hợp với vai trò gợi ý, hỗ trợ kỹ thuật và mở rộng khả năng thử nghiệm; ý tưởng nghệ thuật, định hướng cảm xúc, lựa chọn chất liệu, chỉnh sửa và quyết định công bố tác phẩm cần được con người kiểm soát.</p>
+
+  <h3>4.7. Nguyên tắc sử dụng AI có trách nhiệm</h3>
+  <ul class="bullets">
+    <li>Xác định rõ mục tiêu trước khi sử dụng công cụ AI.</li>
+    <li>Chỉ sử dụng AI như công cụ hỗ trợ, không giao phó toàn bộ quá trình sáng tác.</li>
+    <li>Kiểm tra lại giai điệu, hòa âm, tiết tấu và các thông tin chuyên môn.</li>
+    <li>Đọc điều khoản dịch vụ và tìm hiểu quyền sử dụng đối với kết quả đầu ra.</li>
+    <li>Không tải lên hoặc sử dụng trái phép tác phẩm, bản thu hay dữ liệu của người khác.</li>
+    <li>Minh bạch về mức độ hỗ trợ của AI khi bối cảnh học tập hoặc công bố yêu cầu.</li>
+    <li>Giữ vai trò chủ động của người sáng tác và không ngừng rèn luyện năng lực âm nhạc.</li>
+  </ul>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">04</span><h2>Quy trình 5 bước, Kết luận &amp; Minh chứng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>5. Đề xuất giải pháp: Quy trình sáng tác âm nhạc có sử dụng AI</h3>
+  <p>Từ những phân tích trên, nhóm đề xuất quy trình gồm năm bước giúp người học tận dụng khả năng hỗ trợ của AI nhưng vẫn duy trì tư duy độc lập và trách nhiệm sáng tạo.</p>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Bước</th>
+        <th>Nội dung thực hiện</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Bước 1. Xác định ý tưởng</strong></td><td>Lựa chọn chủ đề, cảm xúc, thể loại, đối tượng nghe và mục tiêu của tác phẩm.</td></tr>
+      <tr><td><strong>Bước 2. Tham khảo AI</strong></td><td>Đặt yêu cầu cụ thể để AI gợi ý ý tưởng, cấu trúc, tiến trình hợp âm hoặc phương án phối khí.</td></tr>
+      <tr><td><strong>Bước 3. Sáng tác và thực hành</strong></td><td>Tự viết, chơi thử trên nhạc cụ, phát triển mô-típ và lựa chọn chất liệu phù hợp.</td></tr>
+      <tr><td><strong>Bước 4. Đánh giá và chỉnh sửa</strong></td><td>Nghe lại, kiểm tra nhạc lý, tính biểu cảm, sự liền mạch; chỉ giữ những gợi ý thực sự có giá trị.</td></tr>
+      <tr><td><strong>Bước 5. Hoàn thiện và minh bạch</strong></td><td>Hoàn thiện bản nhạc, lưu lại quá trình làm việc, kiểm tra quyền sử dụng và ghi nhận mức độ hỗ trợ của AI khi cần.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>5.1. Ví dụ áp dụng quy trình với sinh viên Keyboard/Piano</h4>
+  <div class="table-wrap"><table class="data">
+    <thead>
+      <tr>
+        <th>Thời gian</th>
+        <th>Hoạt động</th>
+        <th>Công cụ / phương tiện</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>5 phút</strong></td><td>Xác định chủ đề, cảm xúc và hình thức đoạn nhạc.</td><td>Sổ ghi chép, đàn piano.</td></tr>
+      <tr><td><strong>5 phút</strong></td><td>Tham khảo một số ý tưởng cấu trúc hoặc hòa âm.</td><td>ChatGPT.</td></tr>
+      <tr><td><strong>15 phút</strong></td><td>Tự phát triển giai điệu, hòa âm và thực hành trên đàn.</td><td>Keyboard/Piano, bản nhạc.</td></tr>
+      <tr><td><strong>5 phút</strong></td><td>Thu âm, nghe lại và ghi chú phần cần chỉnh sửa.</td><td>Điện thoại hoặc phần mềm thu âm.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Đây là ví dụ về một buổi làm việc kéo dài 30 phút (thời lượng có thể thay đổi tùy mục tiêu, trình độ và độ phức tạp của tác phẩm). Điểm quan trọng là AI chỉ hỗ trợ một phần quá trình; sinh viên vẫn phải trực tiếp sáng tác, thực hành và đánh giá kết quả.</p>
+
+  <h4>5.2. Những nguyên tắc cần tuân thủ</h4>
+  <ul class="bullets">
+    <li>Không sử dụng AI chỉ vì xu hướng; cần xác định rõ công cụ giải quyết vấn đề gì.</li>
+    <li>Không sao chép máy móc sản phẩm do AI tạo ra và nhận đó hoàn toàn là thành quả sáng tạo độc lập của mình.</li>
+    <li>Ưu tiên phát triển kỹ năng nhạc lý, nghe, biểu diễn và tư duy sáng tác.</li>
+    <li>Kiểm tra độ chính xác của thông tin và chất lượng âm thanh đầu ra.</li>
+    <li>Tôn trọng bản quyền, quyền liên quan và điều khoản sử dụng của nền tảng.</li>
+    <li>Không sử dụng dữ liệu hoặc bản ghi của người khác khi chưa có quyền phù hợp.</li>
+    <li>Minh bạch về việc sử dụng AI trong bài tập, dự án hoặc sản phẩm khi được yêu cầu.</li>
+    <li>Luôn giữ quyền quyết định nghệ thuật và trách nhiệm đối với tác phẩm cuối cùng.</li>
+  </ul>
+
+  <h3>6. Kết luận</h3>
+  <p>AI đang tạo ra nhiều khả năng mới cho hoạt động sáng tác và sản xuất âm nhạc. Các công cụ AI có thể hỗ trợ người dùng tìm kiếm ý tưởng, thử nghiệm giai điệu, tham khảo hòa âm, xây dựng bản phác thảo và xử lý một số công đoạn kỹ thuật. Nhờ đó, người học có thêm phương tiện để khám phá và tiếp cận quy trình sáng tác hiện đại.</p>
+  <p>Tuy nhiên, việc sử dụng AI cũng đặt ra những vấn đề cần cân nhắc như nguy cơ phụ thuộc, chất lượng đầu ra, tính độc đáo, bản quyền và trách nhiệm khi công bố sản phẩm. AI không tự bảo đảm một tác phẩm có chiều sâu nghệ thuật; giá trị của tác phẩm còn phụ thuộc vào tư duy, trải nghiệm, cảm xúc, kiến thức và lựa chọn của người sáng tác.</p>
+  <p>Qua quá trình thảo luận, nhóm cho rằng có thể sử dụng AI để sáng tác âm nhạc nếu có mục đích rõ ràng và được kiểm soát hợp lý. AI nên đóng vai trò công cụ hỗ trợ, không thay thế quá trình học tập, rèn luyện và sáng tạo của con người. Đối với sinh viên âm nhạc, việc làm chủ kiến thức nhạc lý, kỹ năng biểu diễn, khả năng cảm thụ và tư duy nghệ thuật vẫn là nền tảng quan trọng.</p>
+  <p>Thông qua bài tập nhóm, các thành viên có cơ hội rèn luyện kỹ năng tổ chức cuộc họp trực tuyến, trao đổi học thuật, phân công nhiệm vụ và đánh giá một vấn đề công nghệ dưới nhiều góc nhìn. Nhóm thống nhất rằng thái độ phù hợp không phải là phủ nhận hoàn toàn AI hay phụ thuộc tuyệt đối vào AI, mà là chủ động tìm hiểu, sử dụng có trách nhiệm và giữ gìn vai trò sáng tạo của con người.</p>
+
+  <h3>Ảnh chụp màn hình minh chứng cuộc họp</h3>
+  <div class="product-row">
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-1.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 1" loading="lazy">
+      <figcaption><strong>Minh chứng 1:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-2.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 2" loading="lazy">
+      <figcaption><strong>Minh chứng 2:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-3.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 3" loading="lazy">
+      <figcaption><strong>Minh chứng 3:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-4.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 4" loading="lazy">
+      <figcaption><strong>Minh chứng 4:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-5.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 5" loading="lazy">
+      <figcaption><strong>Minh chứng 5:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-6.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 6" loading="lazy">
+      <figcaption><strong>Minh chứng 6:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-4/anh-7.jpg" alt="Minh chứng cuộc họp trực tuyến Nhóm 1 — Ảnh 7" loading="lazy">
+      <figcaption><strong>Minh chứng 7:</strong> Hình ảnh cuộc họp trực tuyến Nhóm 1</figcaption>
+    </figure>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a href="bai-3.html"><span class="nav-kicker">← Bài trước</span><span class="nav-title">03 · Viết prompt hiệu quả</span></a>
+      <a href="bai-5.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">05 · AI tạo sinh hỗ trợ sáng tạo</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

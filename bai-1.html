@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 01 — Thao tác cơ bản với tệp tin và thư mục | Trịnh Bá Đức</title>
+  <meta name="description" content="Báo cáo thực hành 12 thao tác cơ bản với tệp tin và thư mục trên File Explorer.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 01 — Thao tác cơ bản với tệp tin và thư mục | Trịnh Bá Đức">
+  <meta property="og:description" content="Báo cáo thực hành 12 thao tác cơ bản với tệp tin và thư mục trên File Explorer.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html" aria-current="page"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html" aria-current="page"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--photo">
+  <div class="head-bg"><img src="assets/img/rehearsal.webp" alt=""></div>
+  <span class="head-index" aria-hidden="true">01</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 1 — Máy tính và các thiết bị ngoại vi</span>
+      <span class="pts-badge"><b>0,5</b> điểm</span>
+    </div>
+    <h1 data-head>Thao tác cơ bản với tệp tin và thư mục</h1>
+    <p class="sub" data-head>Thực hành 12 bước quản lý tệp tin và thư mục trên File Explorer.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu bài tập</h2></div>
+      <div class="body">
+<p>Bài thực hành này rèn luyện 12 thao tác cốt lõi khi làm việc với tệp tin và thư mục trên Windows: mở File Explorer, truy cập ổ đĩa, tạo mới, đổi tên, sao chép, di chuyển, xóa thường, xóa vĩnh viễn và khôi phục từ Thùng rác.</p>
+<ul class="bullets">
+  <li>Thao tác thành thạo trên File Explorer bằng chuột phải và các tổ hợp phím tắt cơ bản.</li>
+  <li>Phân biệt rõ cơ chế giữa sao chép (Copy) và di chuyển (Cut), giữa xóa thường (Delete) và xóa vĩnh viễn (Shift + Delete).</li>
+  <li>Biết cách khôi phục tệp tin đã xóa về đúng vị trí ban đầu từ Recycle Bin.</li>
+</ul>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Tóm tắt quá trình thực hiện</h2></div>
+      <div class="body">
+<div class="tools"><span class="tool"><b>File Explorer</b> · Windows</span><span class="tool">Phím tắt (Win+E, Ctrl+C/X/V, Shift+Delete)</span><span class="tool">Recycle Bin</span></div>
+<h3>12 bước thực hiện</h3>
+<ol class="steps">
+  <li><strong>Mở File Explorer:</strong> Nhấn tổ hợp phím <code>Windows + E</code> hoặc nhấp biểu tượng thư mục màu vàng trên thanh tác vụ.</li>
+  <li><strong>Truy cập ổ đĩa/thư mục:</strong> Ở cột trái chọn <code>This PC</code>, sau đó mở ổ đĩa không phải hệ thống (<code>D:</code> hoặc <code>E:</code>; nếu chỉ có <code>C:</code> thì vào <code>Documents</code>).</li>
+  <li><strong>Tạo thư mục mới:</strong> Nhấp chuột phải vào khoảng trống → <code>New → Folder</code>, đặt tên theo mẫu <code>ThucHanh_TrinhBaDuc</code> rồi nhấn Enter.</li>
+  <li><strong>Vào thư mục vừa tạo:</strong> Nhấp đúp chuột để mở thư mục <code>ThucHanh_TrinhBaDuc</code>.</li>
+  <li><strong>Tạo tệp tin văn bản:</strong> Nhấp chuột phải → <code>New → Text Document</code>, đặt tên là <code>GhiChu.txt</code>.</li>
+  <li><strong>Đổi tên tệp tin:</strong> Nhấp chuột phải vào <code>GhiChu.txt</code> → chọn <code>Rename</code>, đổi thành <code>GhiChuQuanTrong.txt</code>.</li>
+  <li><strong>Tạo thư mục con:</strong> Trong <code>ThucHanh_TrinhBaDuc</code>, tạo thêm thư mục con đặt tên là <code>TaiLieu</code>.</li>
+  <li><strong>Sao chép tệp tin (Copy &amp; Paste):</strong> Copy <code>GhiChuQuanTrong.txt</code> (<code>Ctrl + C</code>), mở thư mục <code>TaiLieu</code> và dán (<code>Ctrl + V</code>) để tạo bản sao.</li>
+  <li><strong>Di chuyển tệp tin (Cut &amp; Paste):</strong> Quay lại <code>ThucHanh_TrinhBaDuc</code>, tạo tệp <code>DiChuyen.txt</code>, cắt (<code>Ctrl + X</code>) rồi dán (<code>Ctrl + V</code>) vào <code>TaiLieu</code>; tệp gốc không còn ở vị trí cũ.</li>
+  <li><strong>Xóa tệp tin:</strong> Trong <code>TaiLieu</code>, nhấp chuột phải vào <code>GhiChuQuanTrong.txt</code> → chọn <code>Delete</code> để chuyển vào Thùng rác (Recycle Bin).</li>
+  <li><strong>Xóa vĩnh viễn:</strong> Chọn <code>DiChuyen.txt</code>, nhấn <code>Shift + Delete</code> và xác nhận cảnh báo để xóa hẳn không qua Thùng rác.</li>
+  <li><strong>Khôi phục từ Thùng rác:</strong> Mở <code>Recycle Bin</code> trên màn hình nền, tìm <code>GhiChuQuanTrong.txt</code>, nhấp chuột phải → chọn <code>Restore</code> để đưa tệp về lại <code>TaiLieu</code>.</li>
+</ol>
+<p><strong>AI đã dùng và mục đích:</strong> Bài này không dùng AI — mình tự thực hành trực tiếp toàn bộ 12 bước trên máy tính và chụp ảnh minh chứng từng thao tác.</p>
+<h3>Khó khăn và cách giải quyết</h3>
+<div class="diff">
+  <div class="diff-item"><div class="q">Dễ nhầm giữa Sao chép (Copy) và Di chuyển (Cut)</div><div class="a">Kiểm tra lại cả thư mục nguồn và thư mục đích sau khi dán: <code>Ctrl + C</code> giữ nguyên bản gốc, còn <code>Ctrl + X</code> dời hẳn tệp sang thư mục <code>TaiLieu</code>.</div></div>
+  <div class="diff-item"><div class="q">Nhầm giữa xóa thường và xóa vĩnh viễn</div><div class="a">Đọc kỹ hộp thoại cảnh báo khi nhấn <code>Shift + Delete</code> để tránh xóa mất tệp quan trọng không thể khôi phục từ Recycle Bin.</div></div>
+  <div class="diff-item"><div class="q">Tạo thư mục nhầm vị trí ổ đĩa hệ thống</div><div class="a">Kiểm tra lại thanh địa chỉ trong File Explorer sau khi vào <code>This PC</code> để đảm bảo đang thao tác đúng trên ổ dữ liệu (hoặc <code>Documents</code>).</div></div>
+</div>
+      </div>
+    </section>
+
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Sản phẩm cuối cùng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Cấu trúc thư mục sau khi hoàn thành 12 bước</h3>
+  <pre class="tree">D:\ThucHanh_TrinhBaDuc\
+├── GhiChuQuanTrong.txt          (tệp gốc đổi tên từ GhiChu.txt)
+└── TaiLieu\
+    └── GhiChuQuanTrong.txt      (bản sao đã xóa ở bước 10 và khôi phục ở bước 12)
+    (DiChuyen.txt đã bị xóa vĩnh viễn bằng Shift + Delete ở bước 11)</pre>
+
+  <h3>Bảng tổng hợp thao tác và kết quả</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Thao tác</th><th>Cách thực hiện / Phím tắt</th><th>Kết quả ghi nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Mở File Explorer</td><td><code>Windows + E</code></td><td>Mở nhanh cửa sổ quản lý tệp và truy cập <code>This PC</code></td></tr>
+      <tr><td>Tạo thư mục &amp; tệp</td><td>Chuột phải → <code>New</code></td><td>Tạo <code>ThucHanh_TrinhBaDuc</code>, <code>TaiLieu</code>, <code>GhiChu.txt</code>, <code>DiChuyen.txt</code></td></tr>
+      <tr><td>Đổi tên tệp</td><td>Chuột phải → <code>Rename</code></td><td><code>GhiChu.txt</code> → <code>GhiChuQuanTrong.txt</code></td></tr>
+      <tr><td>Sao chép (Copy)</td><td><code>Ctrl + C</code> → <code>Ctrl + V</code></td><td><code>GhiChuQuanTrong.txt</code> có mặt ở cả thư mục gốc và <code>TaiLieu</code></td></tr>
+      <tr><td>Di chuyển (Cut)</td><td><code>Ctrl + X</code> → <code>Ctrl + V</code></td><td><code>DiChuyen.txt</code> chuyển hẳn từ thư mục gốc vào <code>TaiLieu</code></td></tr>
+      <tr><td>Xóa thường &amp; Khôi phục</td><td><code>Delete</code> → Recycle Bin → <code>Restore</code></td><td><code>GhiChuQuanTrong.txt</code> vào Thùng rác rồi trở về lại <code>TaiLieu</code></td></tr>
+      <tr><td>Xóa vĩnh viễn</td><td><code>Shift + Delete</code></td><td><code>DiChuyen.txt</code> bị xóa hẳn, không lưu trong Recycle Bin</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Ảnh chụp minh chứng 12 bước thực hành</h3>
+  <div class="product-row">
+    <figure class="shot">
+      <img src="assets/img/bai-1/image001.png" alt="Bước 1: Mở File Explorer" loading="lazy">
+      <figcaption><strong>Bước 1:</strong> Mở File Explorer (Windows + E)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image003.png" alt="Bước 2: Truy cập ổ đĩa qua This PC" loading="lazy">
+      <figcaption><strong>Bước 2:</strong> Truy cập ổ đĩa qua This PC</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image005.png" alt="Bước 3: Tạo thư mục ThucHanh_TrinhBaDuc" loading="lazy">
+      <figcaption><strong>Bước 3:</strong> Tạo thư mục <code>ThucHanh_TrinhBaDuc</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image007.png" alt="Bước 4: Mở thư mục vừa tạo" loading="lazy">
+      <figcaption><strong>Bước 4:</strong> Mở thư mục vừa tạo</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image009.png" alt="Bước 5: Tạo tệp văn bản GhiChu.txt" loading="lazy">
+      <figcaption><strong>Bước 5:</strong> Tạo tệp <code>GhiChu.txt</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image011.png" alt="Bước 6: Đổi tên thành GhiChuQuanTrong.txt" loading="lazy">
+      <figcaption><strong>Bước 6:</strong> Đổi tên thành <code>GhiChuQuanTrong.txt</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image013.png" alt="Bước 7: Tạo thư mục con TaiLieu" loading="lazy">
+      <figcaption><strong>Bước 7:</strong> Tạo thư mục con <code>TaiLieu</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image015.png" alt="Bước 8: Sao chép tệp vào TaiLieu" loading="lazy">
+      <figcaption><strong>Bước 8:</strong> Sao chép (Copy &amp; Paste) vào <code>TaiLieu</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image017.png" alt="Bước 9a: Tạo và cắt tệp DiChuyen.txt" loading="lazy">
+      <figcaption><strong>Bước 9a:</strong> Tạo và cắt (Cut) tệp <code>DiChuyen.txt</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image019.png" alt="Bước 9b: Dán tệp DiChuyen.txt vào TaiLieu" loading="lazy">
+      <figcaption><strong>Bước 9b:</strong> Dán tệp <code>DiChuyen.txt</code> vào <code>TaiLieu</code></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image021.png" alt="Bước 10: Xóa tệp GhiChuQuanTrong.txt" loading="lazy">
+      <figcaption><strong>Bước 10:</strong> Xóa <code>GhiChuQuanTrong.txt</code> vào Recycle Bin</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image023.png" alt="Bước 11: Xóa vĩnh viễn DiChuyen.txt" loading="lazy">
+      <figcaption><strong>Bước 11:</strong> Xóa vĩnh viễn <code>DiChuyen.txt</code> (Shift + Delete)</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/img/bai-1/image025.png" alt="Bước 12: Khôi phục tệp từ Recycle Bin" loading="lazy">
+      <figcaption><strong>Bước 12:</strong> Khôi phục <code>GhiChuQuanTrong.txt</code> từ Recycle Bin</figcaption>
+    </figure>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a class="all" href="du-an.html"><span class="nav-kicker">← Quay lại</span><span class="nav-title">Trang Dự án</span></a>
+      <a href="bai-2.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">02 · Tìm kiếm và đánh giá thông tin</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
